@@ -121,17 +121,11 @@ This project demonstrates:
 - Deployment workflow visualization
 - Data presentation and analytics dashboards
 
-## 📸 Project Screenshots
 
-Add screenshots here:
-
-screenshots/dashboard.png
-screenshots/pipeline.png
-screenshots/analytics.png
 
 ## 👨‍💻 Author
 
-**Ayush**  
+**Adarsh Kumar Maurya**  
 GLA University
 
 ## 📄 License
